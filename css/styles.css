@@ -134,8 +134,10 @@ z-index:1
     background-repeat:no-repeat;
     color:#fff;
 }
-.products-hero h1,p{
-    color:rgba(255,255,255,.9);
+.products-hero h1{
+    color:#fff7df;
+    text-shadow:0 2px 12px rgba(7,45,30,.55);
+    
 }
 
 .fertilizer-symbol{
@@ -150,4 +152,10 @@ background-image:linear-gradient(90deg,rgba(7,45,30,.45),rgba(7,45,30,.15)),
     background-position:center;
     background-repeat:no-repeat;
     color:#fff;
+}
+
+.services-hero h1{
+    color:#fff7df;
+    text-shadow:0 2px 12px rgba(7,45,30,.55);
+    
 }
