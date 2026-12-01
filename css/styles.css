@@ -154,7 +154,7 @@ z-index:1
 }
 
 .services-hero{
-background-image:linear-gradient(90deg,rgba(7,45,30,.45),rgba(7,45,30,.15)),
+    background-image:linear-gradient(90deg,rgba(7,45,30,.45),rgba(7,45,30,.15)),
     url("../images/services-hero-bg.webp");
     background-size:cover;
     background-position:center;
@@ -167,3 +167,4 @@ background-image:linear-gradient(90deg,rgba(7,45,30,.45),rgba(7,45,30,.15)),
     text-shadow:0 2px 12px rgba(7,45,30,.55);
     
 }
+
